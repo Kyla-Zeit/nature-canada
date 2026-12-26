@@ -10,7 +10,7 @@
 <!-- Google Fonts -->
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&amp;family=Open+Sans:wght@400;600&amp;display=swap" rel="stylesheet"/>
 <!-- Font Awesome icons -->
-<link href="assets/fontawesome.css" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" rel="stylesheet"/>
 <!-- Additional styles specific to the donation page -->
 <style>
     /* Donation page styles to complement the global stylesheet. These classes
@@ -123,6 +123,8 @@
   </style>
 </head>
 <body>
+<div role="note" style="background:#111827;color:#fff;padding:10px 16px;text-align:center;font:14px/1.5 system-ui,sans-serif;position:relative;z-index:9999">Portfolio concept — not the official Nature Canada website. Forms on this demo do not process donations, subscriptions, or messages. Official site: <a href="https://naturecanada.ca/" style="color:#fff;text-decoration:underline">naturecanada.ca</a>.</div>
+
 <!-- Skip link for accessibility -->
 <a class="skip-link" href="#main-content" style="position:absolute;left:-10000px;top:auto;width:1px;height:1px;overflow:hidden;">Skip to main content</a>
 <!-- Header -->
@@ -148,11 +150,11 @@
 <!-- Donation content -->
 <section class="donation-section container reveal">
 <div class="donation-intro">
-<h2>Make a Secure Donation</h2>
+<h2>Donation Form (Demo)</h2>
 <p>Your contribution fuels our mission to defend nature. Select a gift amount or choose your own, complete your details and help protect Canada’s wildlife and wild spaces.</p>
 </div>
 <div class="donation-form-wrapper">
-<form action="#" class="donation-form" method="post" onsubmit="alert('Thank you for your generous donation!'); return false;">
+<form action="#" class="donation-form" method="post" onsubmit="alert('Demo only: no donation was processed and no payment details were collected. To donate, use the official Nature Canada website.'); return false;">
 <!-- Frequency selection -->
 <h3>Donation Frequency</h3>
 <div class="radio-group">
@@ -221,26 +223,7 @@
 <input id="country" name="country" required="" type="text" value="Canada"/>
 </div>
 </div>
-<!-- Payment information -->
-<h3>Payment Details</h3>
-<div class="form-grid">
-<div class="full-width">
-<label for="cardName">Name on Card*</label>
-<input id="cardName" name="cardName" required="" type="text"/>
-</div>
-<div class="full-width">
-<label for="cardNumber">Card Number*</label>
-<input id="cardNumber" name="cardNumber" required="" type="text"/>
-</div>
-<div>
-<label for="expiry">Expiry Date*</label>
-<input id="expiry" name="expiry" placeholder="MM/YY" required="" type="text"/>
-</div>
-<div>
-<label for="cvc">CVC*</label>
-<input id="cvc" name="cvc" required="" type="text"/>
-</div>
-</div>
+<p><strong>Demo only:</strong> this concept form does not collect payment details and does not process donations. To make a real donation, use the official Nature Canada website at <a href="https://naturecanada.ca/">naturecanada.ca</a>.</p>
 <!-- Additional preferences -->
 <div class="checkboxes">
 <label><input id="dedicate" name="dedicate" type="checkbox"/> Dedicate this donation</label>
